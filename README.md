@@ -1,4 +1,5 @@
 # Lò Men: cửa hàng gốm Bát Tràng
+**Demo:** https://chestertranhieu004.github.io/lo-men-ecommerce/
 
 Website bán gốm thủ công: danh sách sản phẩm có bộ lọc, trang chi tiết, giỏ hàng, mã giảm giá, wishlist, thanh toán nhiều bước, theo dõi đơn hàng và trang quản lý đơn cho người bán. Giao diện theo phong cách mẫu e-commerce nội thất (nền trắng, vàng làm màu nhấn, nút đen, font Montserrat).
 
